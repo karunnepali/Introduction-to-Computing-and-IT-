@@ -1,0 +1,19 @@
+Introduction: Software engineering trends are shifts in the technologies, practices, and engineering processes that materially affect how teams build, secure, deploy, and maintain software. In 2026, artificial intelligence is the biggest driver, but not the only one.  (bairesdev)
+
+1. AI-assisted and agentic coding. Tools now do far more than autocomplete. AI can handle entire implementation workflows, including writing tests, debugging failures, and navigating complex codebases. Forrester predicts software development will become the top use case for AI, evolving from simple code generation into full-cycle engineering.  
+
+2. The changing role of the engineer. As AI writes more code, an engineer's value shifts toward system architecture design, agent coordination, quality evaluation, and breaking down problems strategically.
+
+3. Platform engineering. Companies build internal platforms so developers have standard, ready-made ways to build and deploy. Gartner projects that 80% of software organizations will have dedicated platform teams by 2026.  
+
+4. DevSecOps (security by design). Security is built in from the start instead of tested at the end. One analysis sums this up as security becoming part of the architecture itself. 
+
+5. CI/CD and automation. Continuous integration and deployment keep growing because manual deployment steps limit engineering throughput. 
+
+6. Low-code/no-code platforms. These let non-programmers build apps. The challenge is that business teams can ship logic outside engineering's visibility, so guardrails and review are needed. 
+
+7. Cloud cost control (FinOps) and green software. Cloud costs are becoming more unpredictable due to AI workloads, dynamic scaling, and third-party integrations, so teams now design with cost and energy efficiency in mind.  
+
+8. Cloud-native and edge computing. Microservices, containers (Docker, Kubernetes), and serverless remain standard. Edge computing is growing as billions of IoT devices need to process data in real time.
+
+Conclusion: These trends are merging together. As one source puts it, the goal is no longer coding faster, but engineering systems that are adaptive, secure, cost-aware, and sustainable.
